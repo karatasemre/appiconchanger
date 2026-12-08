@@ -1,0 +1,33 @@
+<resources>
+    <!-- Tüm alias'lar aynı label'ı kullanır; böylece ikon değişince uygulama çekmecede yer değiştirmez. -->
+    <string name="app_name">Icon Changer</string>
+
+    <string name="icon_default">Classic</string>
+    <string name="icon_birthday">Birthday</string>
+
+    <string name="screen_title">App icon</string>
+    <string name="current_icon_label">Current icon</string>
+    <string name="pending_icon_change">The \"%1$s\" icon will be applied when you leave the app.</string>
+
+    <string name="choose_icon_title">Choose an icon</string>
+    <string name="icon_default_hint">Always available</string>
+    <string name="icon_birthday_hint_locked">Unlocks on your birthday</string>
+    <string name="icon_birthday_hint_unlocked">It\'s your day! 🎉</string>
+
+    <string name="birthday_title">Your birthday</string>
+    <string name="birthday_not_set">Not set</string>
+    <string name="birthday_privacy_note">Only the day and month are stored, on this device.</string>
+    <string name="birthday_set">Set</string>
+    <string name="birthday_change">Change</string>
+    <string name="birthday_picker_title">Select your birthday</string>
+    <string name="birthday_banner">Happy birthday! 🎂</string>
+
+    <string name="birthday_dialog_title">Happy birthday! 🎂</string>
+    <string name="birthday_dialog_message">Today is your birthday. Would you like to use the birthday app icon today?</string>
+    <string name="birthday_dialog_note">The icon changes when you leave the app and switches back to Classic after your birthday.</string>
+    <string name="birthday_dialog_confirm">Change icon</string>
+    <string name="birthday_dialog_dismiss">Not now</string>
+
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      android:icon = Ayarlar > Uygulamalar gibi sistem ekranlarında görünen ikon.
+      Launcher'daki ikon ise aşağıdaki, o an enabled olan activity-alias'tan gelir.
+    -->
+    <application
+        android:name=".AppIconChangerApp"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher_default"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_default"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppIconChanger">
+
+        <!--
+          Gerçek activity. Bilinçli olarak LAUNCHER intent-filter'ı YOK:
+          launcher girişleri tamamen alias'lara ait. Aksi halde launcher'da iki ikon görünür.
+        -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!--
+          Her ikon = bir activity-alias. Kural: aynı anda TAM OLARAK BİR alias enabled.
+          - name'ler icon/AppIcon.kt içindeki aliasClassName ile birebir aynı olmalı.
+          - label'lar aynı: ikon değişince uygulama çekmecede yer değiştirmesin.
+          - Manifest varsayılanı: yalnızca DefaultIconAlias enabled (AppIcon.ManifestDefault).
+        -->
+        <activity-alias
+            android:name=".DefaultIconAlias"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_default"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_default"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+
+        <activity-alias
+            android:name=".BirthdayIconAlias"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/ic_launcher_birthday"
+            android:label="@string/app_name"
+            android:roundIcon="@mipmap/ic_launcher_birthday"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+    </application>
+
+</manifest>

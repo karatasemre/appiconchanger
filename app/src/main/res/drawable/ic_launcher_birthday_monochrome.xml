@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon (Android 13+): pastanın silueti. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,23C55.5,25 58,27.5 58,29.5A4,4 0,0 1,50 29.5C50,27.5 52.5,25 54,23Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M52,35A1,1 0,0 1,53 34H55A1,1 0,0 1,56 35V44H52Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M43,44H65A3,3 0,0 1,68 47V55H40V47A3,3 0,0 1,43 44Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,57H72A3,3 0,0 1,75 60V73H33V60A3,3 0,0 1,36 57Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M32.75,74.5H75.25A1.5,1.5 0,0 1,75.25 77.5H32.75A1.5,1.5 0,0 1,32.75 74.5Z" />
+</vector>

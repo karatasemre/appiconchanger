@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">İkon Değiştirici</string>
+
+    <string name="icon_default">Klasik</string>
+    <string name="icon_birthday">Doğum Günü</string>
+
+    <string name="screen_title">Uygulama ikonu</string>
+    <string name="current_icon_label">Aktif ikon</string>
+    <string name="pending_icon_change">«%1$s» ikonu, uygulamadan çıktığında uygulanacak.</string>
+
+    <string name="choose_icon_title">İkon seç</string>
+    <string name="icon_default_hint">Her zaman kullanılabilir</string>
+    <string name="icon_birthday_hint_locked">Doğum gününde açılır</string>
+    <string name="icon_birthday_hint_unlocked">Bugün senin günün! 🎉</string>
+
+    <string name="birthday_title">Doğum günün</string>
+    <string name="birthday_not_set">Belirtilmedi</string>
+    <string name="birthday_privacy_note">Yalnızca gün ve ay, sadece bu cihazda saklanır.</string>
+    <string name="birthday_set">Belirle</string>
+    <string name="birthday_change">Değiştir</string>
+    <string name="birthday_picker_title">Doğum gününü seç</string>
+    <string name="birthday_banner">İyi ki doğdun! 🎂</string>
+
+    <string name="birthday_dialog_title">İyi ki doğdun! 🎂</string>
+    <string name="birthday_dialog_message">Bugün doğum günün. İstersen bugünlük uygulama ikonunu doğum günü ikonuyla değiştirebilirsin.</string>
+    <string name="birthday_dialog_note">İkon, uygulamadan çıktığında değişir; doğum günün geçince tekrar Klasik ikona döner.</string>
+    <string name="birthday_dialog_confirm">İkonu değiştir</string>
+    <string name="birthday_dialog_dismiss">Şimdi değil</string>
+
+    <string name="action_ok">Tamam</string>
+    <string name="action_cancel">İptal</string>
+</resources>
